@@ -24,7 +24,7 @@ for resource in ("punkt", "punkt_tab", "wordnet"):
 
 # ── Configuration ─────────────────────────────────────────────────────────────
 HIDDEN_SIZE          = 64
-LEARNING_RATE        = 0.005
+LEARNING_RATE        = 0.02
 EPOCHS               = 600
 CONFIDENCE_THRESHOLD = 0.75
 INTENTS_FILE         = "intents.json"
